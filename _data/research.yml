@@ -71,11 +71,11 @@
       url: https://arxiv.org/abs/2310.18449
   venue: AAAI 2025
   tags: [Others]
-- year: 2023
-  title: "Fisher Meets BART: Integrating Causal Machine Learning with Randomization Tests"
-  authors: <strong>J. Lee</strong>, D. Puelz, P. Toulis
-  url: /assets/pdf/poster_fbart.pdf
-  links:
-    - label: Poster
-      url: /assets/pdf/poster_fbart.pdf
-  tags: [Causal inference, Experiments]
+# - year: 2023
+#   title: "Fisher Meets BART: Integrating Causal Machine Learning with Randomization Tests"
+#   authors: <strong>J. Lee</strong>, D. Puelz, P. Toulis
+#   url: /assets/pdf/poster_fbart.pdf
+#   links:
+#     - label: Poster
+#       url: /assets/pdf/poster_fbart.pdf
+#   tags: [Causal inference, Experiments]
