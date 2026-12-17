@@ -1,6 +1,7 @@
-- year: 2026
+- year: 2027
   title: Synthetic-Powered Directional Testing
   authors: Y. Byun*, <strong>J. Lee*</strong>, L. Kania, E. Dobriban, B. Wilder
+  venue: ICLR 2027
   tags: [AI]
 - year: 2026
   title: Minimax Rates for Learning Smooth Populations of Parameters
